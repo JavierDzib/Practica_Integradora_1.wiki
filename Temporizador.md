@@ -58,6 +58,11 @@ Configurar display 3 - Configurar Display 2 - Configurar Display 3 - Loop
 
 
 
+# Videos:
 
+Link Simulación: [Video simulacion](https://youtu.be/hXq7K1DruHY)
+
+
+Link Prototipo:
 
 
